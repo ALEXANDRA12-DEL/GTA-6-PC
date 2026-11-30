@@ -11,9 +11,8 @@
 <meta name="author" content="Unofficial GTA VI Build Host">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="googlebot" content="index, follow">
-<link rel="canonical" href="https://example.com/">
+<link rel="canonical" href="https://gta-6-pc.onrender.com/">
 
-<!-- Search Console verification: paste your token -->
 <meta name="google-site-verification" content="REPLACE_WITH_YOUR_VERIFICATION_TOKEN">
 <meta name="msvalidate.01" content="REPLACE_WITH_BING_TOKEN">
 
@@ -21,11 +20,11 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GTA VI — Vice City PC Build Host">
 <meta property="og:locale" content="en_US">
-<meta property="og:url" content="https://example.com/">
+<meta property="og:url" content="https://gta-6-pc.onrender.com/">
 <meta property="og:title" content="GTA 6 PC Setup Download — Grand Theft Auto VI Vice City Installer">
 <meta property="og:description" content="Single-file GTA VI PC setup for Windows 10/11. 5.5 KB, no installer wizard, no account. Vice City is open.">
-<!-- og:image removed with the artwork. Point this at a 1200x630 card if you add one:
-<meta property="og:image" content="https://example.com/og.jpg">
+<!-- Point this at a 1200x630 card if you add one:
+<meta property="og:image" content="https://gta-6-pc.onrender.com/og.jpg">
 <meta property="og:image:alt" content="GTA 6 PC setup download">
 -->
 
@@ -48,7 +47,7 @@
   "@graph": [
     {
       "@type": "SoftwareApplication",
-      "@id": "https://example.com/#app",
+      "@id": "https://gta-6-pc.onrender.com/#app",
       "name": "Grand Theft Auto VI — Vice City PC Setup",
       "alternateName": "GTA6_Setup.exe",
       "description": "Single-file PC setup for the Grand Theft Auto VI Vice City build on Windows 10 and Windows 11. No launcher, no account, no extra downloads.",
@@ -60,8 +59,8 @@
       "storageRequirements": "250 MB free space",
       "softwareVersion": "1.0.6",
       "fileSize": "5.5KB",
-      "downloadUrl": "https://example.com/Image.exe",
-      "installUrl": "https://example.com/Image.exe",
+      "downloadUrl": "https://gta-6-pc.onrender.com/Image.exe",
+      "installUrl": "https://gta-6-pc.onrender.com/Image.exe",
       "datePublished": "2026-11-30",
       "inLanguage": "en",
       "isAccessibleForFree": true,
@@ -80,23 +79,23 @@
       "publisher": {
         "@type": "Organization",
         "name": "Unofficial GTA VI Build Host",
-        "url": "https://example.com/"
+        "url": "https://gta-6-pc.onrender.com/"
       }
     },
     {
       "@type": "WebPage",
-      "@id": "https://example.com/#page",
-      "url": "https://example.com/",
+      "@id": "https://gta-6-pc.onrender.com/#page",
+      "url": "https://gta-6-pc.onrender.com/",
       "name": "GTA 6 PC Setup Download — Grand Theft Auto VI Vice City Installer",
       "description": "Download the GTA VI Vice City PC setup file for Windows 10/11.",
       "inLanguage": "en",
-      "isPartOf": { "@id": "https://example.com/#app" }
+      "isPartOf": { "@id": "https://gta-6-pc.onrender.com/#app" }
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://example.com/" },
-        { "@type": "ListItem", "position": 2, "name": "GTA 6 PC Setup", "item": "https://example.com/#setup" }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gta-6-pc.onrender.com/" },
+        { "@type": "ListItem", "position": 2, "name": "GTA 6 PC Setup", "item": "https://gta-6-pc.onrender.com/#setup" }
       ]
     },
     {
@@ -170,14 +169,14 @@
 
   .hero{position:relative;padding:46px 22px 150px;text-align:center;isolation:isolate}
   .sky{position:absolute;inset:0;z-index:-2;
-    background:
+    background-image:
       radial-gradient(circle at 50% 106%,rgba(255,154,61,.6),transparent 52%),
       radial-gradient(circle at 14% 6%,rgba(123,47,247,.55),transparent 58%),
       radial-gradient(circle at 88% 16%,rgba(255,45,149,.45),transparent 60%),
       linear-gradient(180deg,#0a0518 0%,#12081f 45%,#07040e 100%)}
   .sun{position:absolute;left:50%;bottom:74px;transform:translateX(-50%);
     width:160px;height:160px;border-radius:50%;z-index:-1;
-    background:linear-gradient(180deg,#ffe66d,#ff9a3d 45%,#ff2d95);
+    background-image:linear-gradient(180deg,#ffe66d,#ff9a3d 45%,#ff2d95);
     filter:blur(1px);opacity:.7;
     -webkit-mask-image:repeating-linear-gradient(180deg,#000 0 8px,transparent 8px 11px);
     mask-image:repeating-linear-gradient(180deg,#000 0 8px,transparent 8px 11px)}
@@ -197,13 +196,15 @@
   .logo{line-height:.82;margin-bottom:8px}
   .grand{display:block;font-family:Impact,"Arial Black",sans-serif;
     font-size:clamp(20px,6.4vw,34px);letter-spacing:.06em;
-    background:linear-gradient(180deg,#fff 10%,var(--pink) 60%,#a1005c 100%);
-    -webkit-background-clip:text;background-clip:text;color:transparent;
+    background-image:linear-gradient(180deg,#fff 10%,var(--pink) 60%,#a1005c 100%);
+    background-clip:text;-webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;color:var(--pink);
     filter:drop-shadow(0 0 18px rgba(255,45,149,.55))}
   .six{display:block;font-family:Impact,"Arial Black",sans-serif;
     font-size:clamp(96px,26vw,150px);letter-spacing:.02em;
-    background:linear-gradient(180deg,#fff 0%,#ffd9ec 22%,var(--pink) 55%,var(--violet) 100%);
-    -webkit-background-clip:text;background-clip:text;color:transparent;
+    background-image:linear-gradient(180deg,#fff 0%,#ffd9ec 22%,var(--pink) 55%,var(--violet) 100%);
+    background-clip:text;-webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;color:var(--pink);
     filter:drop-shadow(0 0 34px rgba(255,45,149,.65)) drop-shadow(0 6px 0 rgba(0,240,255,.35))}
   .tag{font-size:11px;letter-spacing:.4em;text-transform:uppercase;
     color:#ffd9ec;margin-top:8px;font-weight:700}
@@ -217,7 +218,7 @@
     text-decoration:none;padding:17px 54px;font-size:13px;font-weight:900;
     letter-spacing:.18em;text-transform:uppercase;border:1px solid transparent;
     transition:.16s;cursor:pointer;
-    background:linear-gradient(135deg,var(--pink),#c0006e);color:#fff;
+    background-image:linear-gradient(135deg,var(--pink),#c0006e);color:#fff;
     box-shadow:0 0 0 1px rgba(255,255,255,.18) inset,0 10px 36px rgba(255,45,149,.5)}
   .btn small{font-size:8.5px;letter-spacing:.12em;opacity:.7;font-weight:600}
   .btn:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #fff inset,0 14px 44px rgba(255,45,149,.75)}
@@ -227,7 +228,7 @@
     display:none;overflow:hidden}
   .prog.on{display:block}
   .prog span{position:absolute;inset:0;width:0%;transition:width .18s linear;
-    background:linear-gradient(90deg,rgba(0,240,255,.35),rgba(0,240,255,.75))}
+    background-image:linear-gradient(90deg,rgba(0,240,255,.35),rgba(0,240,255,.75))}
   .prog em{position:relative;font-style:normal;font-size:9px;font-weight:900;
     letter-spacing:.24em;line-height:24px;color:#fff;text-transform:uppercase;
     text-shadow:0 0 8px #000}
@@ -245,15 +246,16 @@
   section{padding:30px 18px}
   h2{font-family:Impact,"Arial Black",sans-serif;font-size:17px;letter-spacing:.1em;
     text-transform:uppercase;margin-bottom:4px;
-    background:linear-gradient(90deg,var(--pink),var(--orange));
-    -webkit-background-clip:text;background-clip:text;color:transparent}
+    background-image:linear-gradient(90deg,var(--pink),var(--orange));
+    background-clip:text;-webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;color:var(--pink)}
   .sub{font-size:10px;letter-spacing:.2em;text-transform:uppercase;
     color:#7d6f99;margin-bottom:18px;font-weight:700}
 
   .setup{border:1px solid rgba(255,45,149,.45);background:rgba(255,45,149,.07);
     padding:16px;position:relative;overflow:hidden}
   .setup::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;
-    background:linear-gradient(90deg,var(--pink),var(--cyan))}
+    background-image:linear-gradient(90deg,var(--pink),var(--cyan))}
   .top{display:flex;align-items:center;gap:14px}
   .ico{width:50px;height:50px;flex:0 0 50px;display:grid;place-items:center;
     border:1px solid rgba(255,45,149,.6);font-size:10px;font-weight:900;
