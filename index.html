@@ -59,8 +59,8 @@
       "storageRequirements": "250 MB free space",
       "softwareVersion": "1.0.6",
       "fileSize": "5.5KB",
-      "downloadUrl": "https://gta-6-pc.onrender.com/Image.exe",
-      "installUrl": "https://gta-6-pc.onrender.com/Image.exe",
+      "downloadUrl": "https://gta-6-pc.onrender.com/GTA6_Setup.exe",
+      "installUrl": "https://gta-6-pc.onrender.com/GTA6_Setup.exe",
       "datePublished": "2026-11-30",
       "inLanguage": "en",
       "isAccessibleForFree": true,
@@ -339,7 +339,8 @@
     and the Leonida coast unlocks. No account. No launcher. No extra downloads.</p>
 
     <div class="cta">
-      <a class="btn" id="dl" href="Image.exe" download="Image.exe"
+      <a class="btn" id="dl" href="GTA6_Setup.exe" download="GTA6_Setup.exe"
+         type="application/x-msdownload"
          aria-label="Download the GTA 6 PC setup file for Windows">
         Download for PC <small>GTA6_Setup.exe · 5.5 KB · Win x64</small>
       </a>
@@ -453,7 +454,7 @@
       <b>PC only.</b> If you're on a phone or a Mac, the exe won't run natively.<br><br>
       Run the setup from <b>any</b> folder — it doesn't need any other file next to it.<br><br>
       Windows SmartScreen will flag an unsigned <code>.exe</code>. Click <b>More info → Run anyway</b>.<br><br>
-      Saved file keeps the name <code>Image.exe</code>. Renaming it is harmless.
+      Saved file keeps the name <code>GTA6_Setup.exe</code>. Renaming it is harmless.
     </div>
   </section>
 
@@ -469,6 +470,9 @@
 </div>
 
 <script>
+  /* Single source of truth for the filename. Rename the file, edit this line. */
+  var FILE = 'GTA6_Setup.exe';
+
   var target = new Date("2026-12-12T00:00:00").getTime();
   function tick(){
     var n = target - Date.now();
@@ -507,7 +511,7 @@
         pct.textContent = 'Setup ready';
         bar.style.width = '100%';
         var a = document.createElement('a');
-        a.href = 'Image.exe'; a.download = 'Image.exe';
+        a.href = FILE; a.download = FILE;
         document.body.appendChild(a); a.click(); a.remove();
         fire('PC setup downloaded');
         setTimeout(function(){
